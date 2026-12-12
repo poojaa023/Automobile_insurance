@@ -1,17 +1,21 @@
 # Automobile Insurance Complaints Analysis
 
-Presentation and project files for analyzing automobile insurance complaints in **`Automobile_Insurance_Complaints_Presentation.pptx`**.
+Presentation and Power BI report files for analyzing automobile insurance complaints in **`Automobile_Insurance_Complaints_Presentation.pptx`** and **`automobile insurance project.pbix`**.
 
 ## Repository Contents
 - **`Automobile_Insurance_Complaints_Presentation.pptx`** — Slide deck presenting the findings, trends, and takeaways on automobile insurance complaints.
+- **`automobile insurance project.pbix`** — Power BI report file containing the interactive visuals and complaint analysis.
 
 ## Overview
 - **Topic:** Automobile Insurance Complaints
-- **Primary Deliverable:** `Automobile_Insurance_Complaints_Presentation.pptx`
+- **Deliverables:** Presentation deck (`Automobile_Insurance_Complaints_Presentation.pptx`) and Power BI report (`automobile insurance project.pbix`)
 
 ## Key Highlights
-- *Add 2–4 bullet points summarizing the main sections or findings in your presentation (for example: complaint categories/types, key trends or patterns, root causes, and recommendations).*
+- *Replace this bullet with your first main finding or slide topic (for example: top complaint types or categories).*
+- *Replace this bullet with your second main finding or trend (for example: time trends, policy/claim patterns, or regional differences).*
+- *Replace this bullet with your main conclusion or recommendation.*
 
 ## How to View
-1. Open the repository on GitHub and select **`Automobile_Insurance_Complaints_Presentation.pptx`**.
-2. Download the file (or open it in PowerPoint, Google Slides, or LibreOffice Impress) to view all slides and speaker notes.
+1. Open [`Automobile_insurance`](https://github.com/poojaa023/Automobile_insurance) on GitHub and select the file you want to view.
+2. Download **`Automobile_Insurance_Complaints_Presentation.pptx`** to open in PowerPoint, Google Slides, or LibreOffice Impress.
+3. Download **`automobile insurance project.pbix`** and open it in **Power BI Desktop** to explore the report pages and visuals.
